@@ -1,0 +1,54 @@
+🚢 Titanic Dataset Preprocessing - Internship Task
+📄 Overview
+This project involves data preprocessing on the Titanic dataset as part of an internship task. The goal is to prepare the dataset for machine learning models by handling missing values, encoding categorical features, and scaling numerical values.
+
+✅ Tasks Performed
+Loading the Dataset
+
+Read Titanic-Dataset.csv using pandas.
+
+Dropping Irrelevant Columns
+
+Removed Name and Ticket columns since they don’t add predictive value.
+
+Handling Missing Values
+
+Checked for missing values in all columns.
+
+Noted a high percentage of missing data in the Cabin column.
+
+Filled missing values in the Cabin column using the most frequent value (SimpleImputer with 'most_frequent' strategy).
+
+Encoding Categorical Columns
+
+Applied OneHotEncoding to Sex and Cabin columns using OneHotEncoder.
+
+Merged the encoded columns into the main dataframe and dropped the original ones.
+
+Exploratory Data Analysis (EDA)
+
+Used box plots (via Seaborn and Matplotlib) to identify the distribution and presence of outliers in all integer columns.
+
+Feature Scaling
+
+Applied StandardScaler from sklearn to scale all numerical columns for uniformity.
+
+📦 Libraries Used
+pandas
+
+sklearn (SimpleImputer, OneHotEncoder, StandardScaler)
+
+seaborn
+
+matplotlib
+
+📌 Purpose
+This task demonstrates your understanding of:
+
+Data cleaning
+
+Handling categorical and numerical data
+
+Data visualization
+
+Preparing a dataset for further modeling tasks
